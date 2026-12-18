@@ -1,0 +1,24 @@
+{
+  "name": "vn-bhxh-payroll-2026",
+  "version": "1.0.0",
+  "description": "Vietnam 2026 payroll engine for BHXH, BHYT, BHTN, Trade Union (KPCD), and 5-bracket PIT gross-to-net calculations with CSV validation and ND 30/2020 HTML reports.",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/vbc-official/vn-bhxh-payroll-2026",
+  "keywords": [
+    "vietnam-payroll",
+    "bhxh",
+    "bhyt",
+    "bhtn",
+    "kpcd",
+    "pit-2026",
+    "thue-tncn",
+    "gross-to-net",
+    "nd30-2020"
+  ],
+  "skills": [
+    "./skills/vn-bhxh-payroll-2026"
+  ]
+}

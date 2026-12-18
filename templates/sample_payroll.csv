@@ -1,0 +1,7 @@
+employee_id,full_name,department,region,gross_salary,insurance_base,non_taxable_allowance,dependents,other_deductions
+EMP001,Nguyen Van A,Engineering,I,35000000,30000000,730000,1,0
+EMP002,Tran Thi B,Finance,I,52000000,52000000,730000,2,500000
+EMP003,Le Minh C,Operations,II,18000000,18000000,500000,0,0
+EMP004,Pham Thi D,Sales,III,12500000,12500000,0,1,0
+EMP005,Hoang Van E,Executive,I,125000000,110000000,1000000,2,0
+EMP006,Vo Thi F,Support,IV,6500000,6500000,0,0,0

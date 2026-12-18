@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{TITLE}}</title>
+  <style>
+    @page { size: A4 landscape; margin: 14mm; }
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 11pt;
+      color: #111827;
+      margin: 0;
+      padding: 20px;
+      background: #ffffff;
+    }
+    .nd30-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 16px;
+    }
+    .nd30-org {
+      text-align: center;
+      width: 44%;
+    }
+    .nd30-org .company {
+      font-weight: bold;
+      text-transform: uppercase;
+      font-size: 11pt;
+    }
+    .nd30-org .doc-no {
+      font-size: 10pt;
+      margin-top: 4px;
+    }
+    .nd30-motto {
+      text-align: center;
+      width: 52%;
+    }
+    .nd30-motto .country {
+      font-weight: bold;
+      text-transform: uppercase;
+      font-size: 11pt;
+    }
+    .nd30-motto .sub {
+      font-weight: bold;
+      font-size: 10.5pt;
+      border-bottom: 1px solid #111827;
+      display: inline-block;
+      padding-bottom: 2px;
+      margin-top: 2px;
+    }
+    .nd30-motto .date-line {
+      font-style: italic;
+      font-size: 10.5pt;
+      margin-top: 6px;
+    }
+    h1.doc-title {
+      text-align: center;
+      font-size: 14pt;
+      text-transform: uppercase;
+      margin: 12px 0 4px 0;
+    }
+    .doc-subtitle {
+      text-align: center;
+      font-style: italic;
+      font-size: 10.5pt;
+      margin-bottom: 14px;
+    }
+    .meta-grid {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10pt;
+      margin-bottom: 10px;
+      border: 1px solid #d1d5db;
+      padding: 8px 12px;
+      background: #f9fafb;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 9.5pt;
+    }
+    th, td {
+      border: 1px solid #374151;
+      padding: 5px 6px;
+    }
+    th {
+      background: #e5e7eb;
+      text-align: center;
+      font-weight: bold;
+    }
+    td.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    td.center {
+      text-align: center;
+    }
+    tr.total-row td {
+      font-weight: bold;
+      background: #f3f4f6;
+    }
+    .signatures {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 24px;
+      text-align: center;
+      font-size: 10.5pt;
+    }
+    .sig-box {
+      width: 30%;
+    }
+    .sig-title {
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+    .sig-note {
+      font-style: italic;
+      font-size: 9.5pt;
+      margin-top: 2px;
+    }
+    .sig-space {
+      height: 56px;
+    }
+  </style>
+</head>
+<body>
+  <div class="nd30-header">
+    <div class="nd30-org">
+      <div class="company">{{COMPANY_NAME}}</div>
+      <div class="doc-no">MST: {{COMPANY_TAX_ID}}</div>
+      <div class="doc-no">So: {{DOC_NUMBER}}</div>
+    </div>
+    <div class="nd30-motto">
+      <div class="country">CONG HOA XA HOI CHU NGHIA VIET NAM</div>
+      <div class="sub">Doc lap - Tu do - Hanh phuc</div>
+      <div class="date-line">Ngay {{REPORT_DATE}}</div>
+    </div>
+  </div>
+
+  <h1 class="doc-title">BANG THANH TOAN TIEN LUONG, BHXH VA THUE TNCN (2026)</h1>
+  <div class="doc-subtitle">Ky tinh luong: {{PAYROLL_PERIOD}} | Don vi tinh: VND</div>
+
+  <div class="meta-grid">
+    <div><strong>Muc tham chieu BHXH/BHYT:</strong> {{REF_SALARY}} VND (Tran 20x: {{BHXH_CAP}} VND)</div>
+    <div><strong>Giam tru ban than:</strong> 15,500,000 VND | <strong>Nguoi phu thuoc:</strong> 6,200,000 VND/nguoi</div>
+    <div><strong>So lao dong:</strong> {{EMPLOYEE_COUNT}}</div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>STT</th>
+        <th>Ma NV</th>
+        <th>Ho va ten</th>
+        <th>Phong ban</th>
+        <th>Vung</th>
+        <th>Luong Gross</th>
+        <th>NLD BHXH/BHYT/BHTN (10.5%)</th>
+        <th>Giam tru GC</th>
+        <th>Thu nhap tinh thue</th>
+        <th>Thue TNCN (5 bac)</th>
+        <th>Thuc linh (Net)</th>
+        <th>NSDLD BHXH+KPCD (23.5%)</th>
+        <th>Tong chi phi NSDLD</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{TABLE_ROWS}}
+    </tbody>
+  </table>
+
+  <div class="signatures">
+    <div class="sig-box">
+      <div class="sig-title">Nguoi lap bieu</div>
+      <div class="sig-note">(Ky, ho ten)</div>
+      <div class="sig-space"></div>
+    </div>
+    <div class="sig-box">
+      <div class="sig-title">Ke toan truong</div>
+      <div class="sig-note">(Ky, ho ten)</div>
+      <div class="sig-space"></div>
+    </div>
+    <div class="sig-box">
+      <div class="sig-title">Giam doc / Thu truong don vi</div>
+      <div class="sig-note">(Ky, ho ten, dong dau)</div>
+      <div class="sig-space"></div>
+    </div>
+  </div>
+</body>
+</html>
