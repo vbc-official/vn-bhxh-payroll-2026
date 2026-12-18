@@ -1,9 +1,10 @@
 {
   "name": "vn-bhxh-payroll-2026",
+  "displayName": "Tính lương, BHXH và Thuế TNCN 5 bậc Việt Nam 2026",
   "version": "1.0.0",
-  "description": "Vietnam 2026 payroll engine for BHXH, BHYT, BHTN, Trade Union (KPCD), and 5-bracket PIT gross-to-net calculations with CSV validation and ND 30/2020 HTML reports.",
+  "description": "Tính lương Việt Nam 2026: BHXH (17,5%/8%), BHYT (3%/1,5%), BHTN (1%/1%), KPCĐ (2%), thuế TNCN 5 bậc (15,5/6,2 triệu), kiểm tra CSV và xuất báo cáo NĐ 30/2020.",
   "author": {
-    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)"
+    "name": "Cộng đồng Doanh nghiệp Việt Nam (VBC)"
   },
   "license": "MIT",
   "repository": "https://github.com/vbc-official/vn-bhxh-payroll-2026",
